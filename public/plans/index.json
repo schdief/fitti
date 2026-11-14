@@ -2,14 +2,15 @@
   "plans": [
     {
       "id": "ruecken-gesaess-maschinen-40",
-      "title": "Rücken, Gesäß und Beine an Maschinen",
-      "description": "Hüftstreckung, Beinbeuger, Gesäß-Kickbacks und oberer Rücken. Einsteigergewichte an Maschinen und mit leichten Kurzhanteln.",
+      "title": "Rücken, Gesäß und Beine",
+      "description": "Einbeinige Kettlebell-RDLs, Beinbeuger, Gesäß-Kickbacks und oberer Rücken. Einsteigergewichte an Maschinen und mit leichten Hanteln.",
       "estimatedDurationMin": 31,
       "level": "beginner",
       "equipment": [
         "machine",
         "dumbbells",
-        "bench"
+        "bench",
+        "kettlebell"
       ],
       "targetMuscles": [
         "glutes",

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "ruecken-gesaess-maschinen-40",
-  "title": "Rücken, Gesäß und Beine an Maschinen",
-  "description": "Hüftstreckung, Beinbeuger, Gesäß-Kickbacks und oberer Rücken. Einsteigergewichte an Maschinen und mit leichten Kurzhanteln.",
+  "title": "Rücken, Gesäß und Beine",
+  "description": "Einbeinige Kettlebell-RDLs, Beinbeuger, Gesäß-Kickbacks und oberer Rücken. Einsteigergewichte an Maschinen und mit leichten Hanteln.",
   "estimatedDurationMin": 31,
   "level": "beginner",
-  "equipment": ["machine", "dumbbells", "bench"],
+  "equipment": ["machine", "dumbbells", "bench", "kettlebell"],
   "targetMuscles": [
     "glutes",
     "hamstrings",
@@ -26,27 +26,23 @@
       "restBetweenRoundsSec": 0,
       "exercises": [
         {
-          "exerciseId": "hip-thrust-machine",
-          "name": "Hip Thrust Maschine",
+          "exerciseId": "single-leg-kettlebell-rdl",
+          "name": "Einbeinige Kettlebell-RDLs",
           "mode": "reps",
           "usesWeight": true,
-          "primaryMuscles": ["glutes"],
-          "secondaryMuscles": ["hamstrings", "quads"],
-          "equipment": ["machine"],
-          "timing": { "toMidSec": 1, "holdMidSec": 1, "toStartSec": 2 },
+          "primaryMuscles": ["glutes", "hamstrings"],
+          "secondaryMuscles": ["lower-back", "abs"],
+          "equipment": ["kettlebell"],
+          "timing": { "toMidSec": 3, "toStartSec": 3 },
           "cues": [
-            "Oben kurz halten und Gesäß fest anspannen",
-            "Rippen unten lassen, kein Hohlkreuz"
+            "Wiederholungen je Seite, Standknie leicht gebeugt",
+            "Hüfte nach hinten schieben und Rücken neutral halten",
+            "Kettlebell nah am Standbein führen"
           ],
           "sets": [
-            { "reps": 12, "targetWeightKg": 25, "restSec": 75 },
-            { "reps": 11, "targetWeightKg": 30, "restSec": 75 },
-            {
-              "reps": 10,
-              "targetWeightKg": 30,
-              "restSec": 90,
-              "note": "Zzgl. Eigengewicht der Maschine"
-            }
+            { "reps": 12, "targetWeightKg": null, "restSec": 75, "note": "je Seite" },
+            { "reps": 11, "targetWeightKg": null, "restSec": 75, "note": "je Seite" },
+            { "reps": 10, "targetWeightKg": null, "restSec": 90, "note": "je Seite" }
           ]
         },
         {
