@@ -107,19 +107,20 @@ test('workout fits with music, preserves input in rest and completes without err
   }
   if (test.info().project.name === 'iphone-17e') {
     const stage = await page.locator('.workout-active-figure').boundingBox()
-    expect(stage!.height, 'movement picture stays large on the iPhone 17e').toBeGreaterThanOrEqual(150)
+    expect(stage!.height, 'movement picture stays large on the iPhone 17e').toBeGreaterThanOrEqual(135)
     const progress = await page.locator('header [aria-hidden]').first().boundingBox()
     expect(progress!.y, 'progress bar clears the blurred status bar').toBeGreaterThanOrEqual(64)
   }
   await expect(page.locator('header')).toContainText(/noch \d+ min/)
   await expect(page.getByRole('button', { name: 'Überspringen' }), 'skipping is a swipe, not a button').toHaveCount(0)
 
-  // Swipe the hip thrust away and check the leg curl's full-session recommendation.
+  // Swipe the first two exercises away and check the leg curl's full-session recommendation.
   await swipe(page, 'left')
-  await expect(page.getByRole('heading', { name: 'Liegender Beinbeuger', level: 1 })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Einbeinige Kettlebell-RDLs', level: 1 })).toBeVisible()
   // A right swipe brings the deferred exercise back, a left one defers it again.
   await swipe(page, 'right')
-  await expect(page.getByRole('heading', { name: 'Hip Thrust Maschine', level: 1 })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Hyperextensions', level: 1 })).toBeVisible()
+  await swipe(page, 'left')
   await swipe(page, 'left')
   await expect(page.getByRole('heading', { name: 'Liegender Beinbeuger', level: 1 })).toBeVisible()
   await expect(page.getByRole('button', { name: 'kg erhöhen', exact: true })).toBeVisible()

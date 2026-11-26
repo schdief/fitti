@@ -2,12 +2,13 @@
   "schemaVersion": 1,
   "id": "ruecken-gesaess-maschinen-40",
   "title": "Rücken, Gesäß und Beine",
-  "description": "Einbeinige Kettlebell-RDLs, Beinbeuger, Gesäß-Kickbacks und oberer Rücken. Einsteigergewichte an Maschinen und mit leichten Hanteln.",
-  "estimatedDurationMin": 31,
+  "description": "Hyperextensions, einbeinige Kettlebell-RDLs, Beinbeuger und oberer Rücken. Einsteigergewichte an Maschinen und mit freien Gewichten.",
+  "estimatedDurationMin": 30,
   "level": "beginner",
-  "equipment": ["machine", "dumbbells", "bench", "kettlebell"],
+  "equipment": ["machine", "plates", "kettlebell", "dumbbells", "bench"],
   "targetMuscles": [
     "glutes",
+    "lower-back",
     "hamstrings",
     "upper-back",
     "lats",
@@ -25,6 +26,26 @@
       "rounds": 1,
       "restBetweenRoundsSec": 0,
       "exercises": [
+        {
+          "exerciseId": "back-extension",
+          "name": "Hyperextensions",
+          "mode": "reps",
+          "usesWeight": true,
+          "primaryMuscles": ["glutes", "lower-back"],
+          "secondaryMuscles": ["hamstrings"],
+          "equipment": ["machine", "plates"],
+          "timing": { "toMidSec": 2, "holdMidSec": 0, "toStartSec": 2, "holdStartSec": 1 },
+          "setup": "Stufe 4",
+          "cues": [
+            "Hantelscheibe eng vor der Brust halten",
+            "Bewegung aus der Hüfte, Rücken bleibt lang"
+          ],
+          "sets": [
+            { "reps": 12, "targetWeightKg": null, "restSec": 75 },
+            { "reps": 12, "targetWeightKg": null, "restSec": 75 },
+            { "reps": 10, "targetWeightKg": null, "restSec": 90 }
+          ]
+        },
         {
           "exerciseId": "single-leg-kettlebell-rdl",
           "name": "Einbeinige Kettlebell-RDLs",
@@ -60,26 +81,6 @@
             { "reps": 12, "targetWeightKg": 25, "restSec": 60 },
             { "reps": 11, "targetWeightKg": 27.5, "restSec": 60 },
             { "reps": 10, "targetWeightKg": 27.5, "restSec": 60 }
-          ]
-        },
-        {
-          "exerciseId": "glute-kickback-machine",
-          "name": "Gluteus Maximus Maschine",
-          "mode": "reps",
-          "usesWeight": true,
-          "primaryMuscles": ["glutes"],
-          "secondaryMuscles": ["hamstrings"],
-          "equipment": ["machine"],
-          "timing": { "toMidSec": 1, "holdMidSec": 1, "toStartSec": 2 },
-          "cues": [
-            "Je Bein alle Wiederholungen, dann Seite wechseln",
-            "Brust am Polster, Rücken neutral, kein Hohlkreuz",
-            "Aus der Hüfte drücken, oben das Gesäß anspannen"
-          ],
-          "sets": [
-            { "reps": 12, "targetWeightKg": null, "restSec": 60 },
-            { "reps": 11, "targetWeightKg": null, "restSec": 60 },
-            { "reps": 10, "targetWeightKg": null, "restSec": 75 }
           ]
         },
         {

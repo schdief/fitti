@@ -4,7 +4,8 @@
   "facing": "right",
   "props": [
     { "type": "bench", "x": 38, "y": 62, "w": 18, "h": 4, "rot": -30 },
-    { "type": "box", "x": 20, "y": 78, "w": 10, "h": 12 }
+    { "type": "box", "x": 20, "y": 78, "w": 10, "h": 12 },
+    { "type": "plate", "attachTo": "handR" }
   ],
   "poses": {
     "start": {
