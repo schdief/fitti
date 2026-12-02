@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "ruecken-gesaess-maschinen-40",
   "title": "Rücken, Gesäß und Beine",
-  "description": "Hyperextensions, einbeinige Kettlebell-RDLs, Beinbeuger und oberer Rücken. Einsteigergewichte an Maschinen und mit freien Gewichten.",
+  "description": "Hyperextensions, einbeinige Kettlebell-RDLs, Beinbeuger, Chest-Supported Rows und Schultern. Einsteigergewichte an Maschinen und mit freien Gewichten.",
   "estimatedDurationMin": 30,
   "level": "beginner",
   "equipment": ["machine", "plates", "kettlebell", "dumbbells", "bench"],
@@ -84,23 +84,24 @@
           ]
         },
         {
-          "exerciseId": "chest-supported-row",
-          "name": "Brustgestütztes Rudern",
+          "exerciseId": "chest-supported-dumbbell-row",
+          "name": "Chest-Supported Rows",
           "mode": "reps",
           "usesWeight": true,
           "primaryMuscles": ["upper-back", "lats"],
           "secondaryMuscles": ["biceps", "rear-delts"],
-          "equipment": ["machine"],
+          "equipment": ["dumbbells", "bench"],
           "timing": { "toMidSec": 2, "holdMidSec": 1, "toStartSec": 2 },
-          "setup": "Sitz 5 · Arm 2",
+          "setup": "Bank 45°",
+          "weightStepKg": 1,
           "cues": [
-            "Schulterblätter zuerst zusammenziehen",
-            "Ellbogen eng am Körper nach hinten führen"
+            "Brust bleibt ruhig auf der Bank",
+            "Schulterblätter zusammenziehen, Ellbogen eng führen"
           ],
           "sets": [
-            { "reps": 12, "targetWeightKg": 30, "restSec": 60 },
-            { "reps": 11, "targetWeightKg": 32.5, "restSec": 60 },
-            { "reps": 10, "targetWeightKg": 32.5, "restSec": 60 }
+            { "reps": 12, "targetWeightKg": 8, "restSec": 60 },
+            { "reps": 11, "targetWeightKg": 10, "restSec": 60 },
+            { "reps": 10, "targetWeightKg": 10, "restSec": 60 }
           ]
         },
         {

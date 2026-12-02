@@ -1,0 +1,34 @@
+{
+  "id": "chest-supported-dumbbell-row",
+  "view": "side",
+  "facing": "right",
+  "props": [
+    { "type": "bench", "x": 40.6, "y": 54.5, "w": 27, "h": 4, "rot": -45 },
+    { "type": "dumbbell", "attachTo": "handR" }
+  ],
+  "poses": {
+    "start": {
+      "head": [64, 36],
+      "neck": [60, 40],
+      "shoulderR": [56, 44],
+      "shoulderL": [56, 46],
+      "elbowR": [57, 58],
+      "elbowL": [55, 59],
+      "handR": [58, 72],
+      "handL": [56, 73],
+      "hip": [40, 60],
+      "kneeR": [35, 75],
+      "kneeL": [33, 75],
+      "footR": [30, 89],
+      "footL": [28, 90]
+    },
+    "mid": {
+      "elbowR": [42, 43.5],
+      "elbowL": [41, 45],
+      "handR": [50, 55],
+      "handL": [49, 56.5]
+    }
+  },
+  "arrowJoint": "handR",
+  "emphasis": ["upper-back", "lats"]
+}
