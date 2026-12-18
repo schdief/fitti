@@ -1,0 +1,36 @@
+{
+  "id": "banded-half-kneeling-pallof-press",
+  "view": "three-quarter",
+  "facing": "right",
+  "props": [
+    { "type": "wall", "x": 14, "y": 24, "w": 2.6, "h": 66 },
+    { "type": "mat", "x": 28, "y": 89, "w": 48, "h": 3 },
+    { "type": "band", "x": 15.3, "y": 47, "attachTo": "handL" }
+  ],
+  "poses": {
+    "start": {
+      "head": [50, 27],
+      "neck": [50, 36],
+      "shoulderL": [43, 40],
+      "shoulderR": [57, 40],
+      "elbowL": [41, 51],
+      "elbowR": [60, 51],
+      "handL": [50, 47],
+      "handR": [53, 47],
+      "hip": [50, 66],
+      "kneeL": [44, 86],
+      "kneeR": [65, 69],
+      "footL": [36, 89],
+      "footR": [67, 89]
+    },
+    "mid": {
+      "elbowL": [54, 46],
+      "elbowR": [63, 46],
+      "handL": [65, 51],
+      "handR": [68, 51]
+    }
+  },
+  "arrowJoint": "handR",
+  "depthJoints": ["elbowL", "elbowR", "handL", "handR"],
+  "emphasis": ["abs", "obliques"]
+}

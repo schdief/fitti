@@ -1,0 +1,35 @@
+{
+  "id": "banded-dead-bug",
+  "view": "side",
+  "facing": "right",
+  "props": [
+    { "type": "wall", "x": 10, "y": 46, "w": 2.6, "h": 44 },
+    { "type": "mat", "x": 18, "y": 89, "w": 78, "h": 3 },
+    { "type": "band", "x": 11.3, "y": 66, "attachTo": "handR" }
+  ],
+  "poses": {
+    "start": {
+      "head": [28, 82],
+      "neck": [33, 83],
+      "shoulderR": [39, 83],
+      "shoulderL": [39, 85],
+      "elbowR": [40, 69],
+      "elbowL": [38, 71],
+      "handR": [41, 56],
+      "handL": [39, 58],
+      "hip": [61, 84],
+      "kneeR": [61, 66],
+      "kneeL": [78.6, 82],
+      "footR": [78, 66],
+      "footL": [95.5, 84]
+    },
+    "mid": {
+      "kneeR": [78.8, 81],
+      "kneeL": [59, 66.4],
+      "footR": [95.7, 83],
+      "footL": [76, 66.4]
+    }
+  },
+  "arrowJoint": "footR",
+  "emphasis": ["abs", "obliques"]
+}

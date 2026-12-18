@@ -128,9 +128,11 @@ ist, verdeckt der Körper.
   `{ "type": "mat", "x": 10, "y": 89, "w": 78, "h": 3 }`.
 - **An ein Gelenk gebunden**, mit `attachTo` – etwa `{ "type": "dumbbell", "attachTo": "handR" }`.
   Die Requisite folgt dem Gelenk automatisch in beiden Posen.
-- **Seilzug**, ein `cable` mit `x`, `y` und `attachTo` – etwa
-  `{ "type": "cable", "x": 78, "y": 43, "attachTo": "handR" }`. Das Seil läuft von der
-  Umlenkrolle bei x/y zum Gelenk, mit Griff in der Hand, und bleibt verbunden.
+- **Seilzug oder verankertes Band**, ein `cable` oder `band` mit `x`, `y` und `attachTo` – etwa
+  `{ "type": "cable", "x": 78, "y": 43, "attachTo": "handR" }` oder
+  `{ "type": "band", "x": 15.3, "y": 47, "attachTo": "handL" }`. Das Seil läuft von der
+  Umlenkrolle bei x/y zum Gelenk, mit Griff in der Hand; das Band läuft als doppelte Schlaufe
+  vom Ankerpunkt vor dem Körper zum Gelenk und bleibt verbunden.
 
 Hinweise zu einzelnen Typen:
 

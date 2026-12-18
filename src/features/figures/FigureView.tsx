@@ -159,9 +159,37 @@ function Tether({ anchor, at }: { anchor: Point; at: Point }) {
   )
 }
 
+/**
+ * Verankertes Widerstandsband von einem festen Ankerpunkt zum Gelenk.
+ * Zwei eng geführte Stränge zeigen die Schlaufe und spannen sich mit der Hand mit.
+ */
+function BandTether({ anchor, at }: { anchor: Point; at: Point }) {
+  const dx = at[0] - anchor[0]
+  const dy = at[1] - anchor[1]
+  const length = Math.hypot(dx, dy) || 1
+  const angle = Math.atan2(dy, dx) * 180 / Math.PI
+  const nx = (-dy / length) * 0.65
+  const ny = (dx / length) * 0.65
+  return (
+    <g>
+      <line x1={anchor[0] + nx} y1={anchor[1] + ny} x2={at[0] + nx} y2={at[1] + ny} stroke="#e0a854" strokeWidth={1.1} strokeLinecap="round" />
+      <line x1={anchor[0] - nx} y1={anchor[1] - ny} x2={at[0] - nx} y2={at[1] - ny} stroke="#b57d2c" strokeWidth={1.1} strokeLinecap="round" />
+      <g transform={`translate(${anchor[0]} ${anchor[1]}) rotate(${angle})`}>
+        <rect x={-1.6} y={-2.1} width={3.2} height={4.2} rx={1.1} fill="#b57d2c" stroke="#f0c57d" strokeWidth={0.4} />
+      </g>
+      <circle cx={at[0]} cy={at[1]} r={1.4} fill="none" stroke="#e0a854" strokeWidth={0.9} />
+    </g>
+  )
+}
+
 /** Ein Seil mit fester Rolle und Gelenk spannt sich zwischen beiden. */
 function isTether(prop: Figure['props'][number]): boolean {
   return prop.type === 'cable' && prop.attachTo !== undefined && prop.x !== undefined && prop.y !== undefined
+}
+
+/** Ein verankertes Widerstandsband läuft vom Ankerpunkt vor dem Körper zum Gelenk. */
+function isAnchoredBand(prop: Figure['props'][number]): boolean {
+  return prop.type === 'band' && prop.attachTo !== undefined && prop.x !== undefined && prop.y !== undefined
 }
 
 function HeldProp({ type, at }: { type: PropType; at: [number, number] }) {
@@ -358,8 +386,13 @@ export function FigureContent({
 
       <HumanBody joints={joints} figure={figure} id={id} />
 
+      {figure.props.filter(isAnchoredBand).map((prop, index) => {
+        const at = joints[prop.attachTo!]
+        return at ? <BandTether key={`band-${index}`} anchor={[prop.x!, prop.y!]} at={at} /> : null
+      })}
+
       {figure.props
-        .filter((prop) => prop.attachTo && !isTether(prop))
+        .filter((prop) => prop.attachTo && !isTether(prop) && !isAnchoredBand(prop))
         .map((prop, index) => {
           const at = joints[prop.attachTo!]
           return at ? <HeldProp key={`held-${index}`} type={prop.type} at={at} /> : null

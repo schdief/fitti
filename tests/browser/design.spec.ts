@@ -54,7 +54,7 @@ test('catalogue, logbook, settings and detail fit; navigation stays at the botto
       expect(Math.abs(bottom - (page.viewportSize()?.height ?? 0))).toBeLessThan(2)
     }
   }
-  await expect(page.locator('[data-human-body]')).toHaveCount(6)
+  await expect(page.locator('[data-human-body]')).toHaveCount(7)
   // The SVG renderer needs unique gradient/marker IDs even for duplicate exercises.
   expect(await page.locator('svg [id]').evaluateAll((elements) => {
     const ids = elements.map((e) => e.id)
@@ -65,7 +65,7 @@ test('catalogue, logbook, settings and detail fit; navigation stays at the botto
 })
 
 test('workout fits with music, preserves input in rest and completes without errors', async ({ page }) => {
-  // Runs all 18 sets while the figure animates; WebKit on Windows needs longer than 30 s for that.
+  // Runs all 21 sets while the figure animates; WebKit on Windows needs longer than 30 s for that.
   test.setTimeout(60_000)
   const errors: string[] = []
   page.on('pageerror', (error) => errors.push(error.message))
@@ -114,19 +114,16 @@ test('workout fits with music, preserves input in rest and completes without err
   await expect(page.locator('header')).toContainText(/noch \d+ min/)
   await expect(page.getByRole('button', { name: 'Überspringen' }), 'skipping is a swipe, not a button').toHaveCount(0)
 
-  // Swipe the first two exercises away and check the leg curl's full-session recommendation.
+  // Swipe the first exercise away, bring it back, and check its full-session recommendation.
   await swipe(page, 'left')
   await expect(page.getByRole('heading', { name: 'Einbeinige Kettlebell-RDLs', level: 1 })).toBeVisible()
-  // A right swipe brings the deferred exercise back, a left one defers it again.
+  // A right swipe brings the deferred exercise back.
   await swipe(page, 'right')
-  await expect(page.getByRole('heading', { name: 'Hyperextensions', level: 1 })).toBeVisible()
-  await swipe(page, 'left')
-  await swipe(page, 'left')
-  await expect(page.getByRole('heading', { name: 'Liegender Beinbeuger', level: 1 })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Butterfly Reverse', level: 1 })).toBeVisible()
   await expect(page.getByRole('button', { name: 'kg erhöhen', exact: true })).toBeVisible()
-  await expect(page.getByTestId('workout-recommendation')).toContainText('HOCH · 27,5 kg')
+  await expect(page.getByTestId('workout-recommendation')).toContainText('HOCH · 25 kg')
   await expect(page.getByTestId('workout-recommendation')).toContainText(/Alle 3 Satz-Ziele erreicht/)
-  await expect(page.getByRole('status').last()).toHaveText('27,5')
+  await expect(page.getByRole('status').last()).toHaveText('25')
   const stackedInputs = await page.locator('main').evaluate((main) => {
     const image = main.querySelector('.workout-active-figure')!.getBoundingClientRect()
     const outputs = [...main.querySelectorAll('output')].map((element) => element.getBoundingClientRect())
@@ -157,9 +154,9 @@ test('workout fits with music, preserves input in rest and completes without err
   }
   await page.getByRole('button', { name: 'Weiter', exact: true }).click()
   await expect(page.getByRole('status').last()).toHaveText(weight!)
-  for (let i = 0; i < 17; i++) {
+  for (let i = 0; i < 20; i++) {
     await page.getByRole('button', { name: 'Fertig', exact: true }).click()
-    if (i < 16) await page.getByRole('button', { name: 'Weiter', exact: true }).click()
+    if (i < 19) await page.getByRole('button', { name: 'Weiter', exact: true }).click()
   }
   await expect(page.getByRole('heading', { name: 'Geschafft', exact: true })).toBeVisible()
   await fitsWidth(page)

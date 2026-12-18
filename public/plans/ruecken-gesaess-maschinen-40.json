@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "id": "ruecken-gesaess-maschinen-40",
   "title": "Rücken, Gesäß und Beine",
-  "description": "Hyperextensions, einbeinige Kettlebell-RDLs, Beinbeuger, Chest-Supported Rows und Schultern. Einsteigergewichte an Maschinen und mit freien Gewichten.",
-  "estimatedDurationMin": 30,
+  "description": "Butterfly Reverse, einbeinige Kettlebell-RDLs, Banded Dead Bugs, Pallof Press, Chest-Supported Rows, Y-Raises und Beinbeuger. Maschinen, freie Gewichte und Widerstandsband.",
+  "estimatedDurationMin": 32,
   "level": "beginner",
-  "equipment": ["machine", "plates", "kettlebell", "dumbbells", "bench"],
+  "equipment": ["machine", "kettlebell", "resistance-band", "mat", "dumbbells", "bench"],
   "targetMuscles": [
+    "rear-delts",
     "glutes",
-    "lower-back",
     "hamstrings",
+    "abs",
     "upper-back",
     "lats",
-    "rear-delts",
     "shoulders",
     "traps"
   ],
-  "tags": ["gerätetraining", "rückseite", "einsteiger"],
+  "tags": ["gerätetraining", "rückseite", "core", "einsteiger"],
   "metValue": 4.5,
   "avgHeartRateBpm": 122,
   "blocks": [
@@ -27,23 +27,22 @@
       "restBetweenRoundsSec": 0,
       "exercises": [
         {
-          "exerciseId": "back-extension",
-          "name": "Hyperextensions",
+          "exerciseId": "reverse-pec-deck",
+          "name": "Butterfly Reverse",
           "mode": "reps",
           "usesWeight": true,
-          "primaryMuscles": ["glutes", "lower-back"],
-          "secondaryMuscles": ["hamstrings"],
-          "equipment": ["machine", "plates"],
-          "timing": { "toMidSec": 2, "holdMidSec": 0, "toStartSec": 2, "holdStartSec": 1 },
-          "setup": "Stufe 4",
-          "cues": [
-            "Hantelscheibe eng vor der Brust halten",
-            "Bewegung aus der Hüfte, Rücken bleibt lang"
-          ],
+          "primaryMuscles": ["rear-delts"],
+          "secondaryMuscles": ["upper-back", "traps"],
+          "equipment": ["machine"],
+          "timing": { "toMidSec": 2, "holdMidSec": 1, "toStartSec": 2 },
+          "setup": "Sitz 4 · Arme 1",
+          "weightStepKg": 7,
+          "weightOptionsKg": [10, 11, 18, 25],
+          "cues": ["Ellbogen leicht gebeugt lassen", "Nicht mit Schwung arbeiten"],
           "sets": [
-            { "reps": 12, "targetWeightKg": null, "restSec": 75 },
-            { "reps": 12, "targetWeightKg": null, "restSec": 75 },
-            { "reps": 10, "targetWeightKg": null, "restSec": 90 }
+            { "reps": 15, "targetWeightKg": 18, "restSec": 45 },
+            { "reps": 14, "targetWeightKg": 18, "restSec": 45 },
+            { "reps": 12, "targetWeightKg": 25, "restSec": 60 }
           ]
         },
         {
@@ -67,20 +66,43 @@
           ]
         },
         {
-          "exerciseId": "lying-leg-curl",
-          "name": "Liegender Beinbeuger",
+          "exerciseId": "banded-dead-bug",
+          "name": "Banded Dead Bugs",
           "mode": "reps",
-          "usesWeight": true,
-          "primaryMuscles": ["hamstrings"],
-          "secondaryMuscles": ["calves"],
-          "equipment": ["machine"],
-          "timing": { "toMidSec": 2, "holdMidSec": 1, "toStartSec": 2 },
-          "setup": "Fuß 1 · Knie 4",
-          "cues": ["Hüfte bleibt auf dem Polster", "Langsam ablassen, nicht fallen lassen"],
+          "usesWeight": false,
+          "primaryMuscles": ["abs"],
+          "secondaryMuscles": ["obliques", "lower-back"],
+          "equipment": ["resistance-band", "mat"],
+          "timing": { "toMidSec": 2, "holdMidSec": 1, "toStartSec": 2, "holdStartSec": 1 },
+          "cues": [
+            "Band hinter dem Kopf verankern und über der Brust auf Spannung halten",
+            "Unteren Rücken fest auf der Matte halten, Rippen unten",
+            "Beine langsam im Wechsel tief strecken, ohne Hohlkreuz"
+          ],
           "sets": [
-            { "reps": 12, "targetWeightKg": 25, "restSec": 60 },
-            { "reps": 11, "targetWeightKg": 27.5, "restSec": 60 },
-            { "reps": 10, "targetWeightKg": 27.5, "restSec": 60 }
+            { "reps": 10, "restSec": 45, "note": "je Seite" },
+            { "reps": 10, "restSec": 45, "note": "je Seite" },
+            { "reps": 10, "restSec": 45, "note": "je Seite" }
+          ]
+        },
+        {
+          "exerciseId": "banded-half-kneeling-pallof-press",
+          "name": "Banded Half-Kneeling Pallof Press",
+          "mode": "reps",
+          "usesWeight": false,
+          "primaryMuscles": ["abs"],
+          "secondaryMuscles": ["obliques", "glutes", "shoulders"],
+          "equipment": ["resistance-band", "mat"],
+          "timing": { "toMidSec": 2, "holdMidSec": 2, "toStartSec": 2 },
+          "cues": [
+            "Halbkniend seitlich zum Band, inneres Knie auf der Matte",
+            "Arme vor der Brust gerade nach vorn drücken und kurz halten",
+            "Rumpf und Hüfte fest anspannen, nicht zum Band drehen"
+          ],
+          "sets": [
+            { "reps": 10, "restSec": 45, "note": "je Seite" },
+            { "reps": 10, "restSec": 45, "note": "je Seite" },
+            { "reps": 10, "restSec": 45, "note": "je Seite" }
           ]
         },
         {
@@ -125,22 +147,20 @@
           ]
         },
         {
-          "exerciseId": "reverse-pec-deck",
-          "name": "Butterfly Reverse",
+          "exerciseId": "lying-leg-curl",
+          "name": "Liegender Beinbeuger",
           "mode": "reps",
           "usesWeight": true,
-          "primaryMuscles": ["rear-delts"],
-          "secondaryMuscles": ["upper-back", "traps"],
+          "primaryMuscles": ["hamstrings"],
+          "secondaryMuscles": ["calves"],
           "equipment": ["machine"],
           "timing": { "toMidSec": 2, "holdMidSec": 1, "toStartSec": 2 },
-          "setup": "Sitz 4 · Arme 1",
-          "weightStepKg": 7,
-          "weightOptionsKg": [10, 11, 18, 25],
-          "cues": ["Ellbogen leicht gebeugt lassen", "Nicht mit Schwung arbeiten"],
+          "setup": "Fuß 1 · Knie 4",
+          "cues": ["Hüfte bleibt auf dem Polster", "Langsam ablassen, nicht fallen lassen"],
           "sets": [
-            { "reps": 15, "targetWeightKg": 18, "restSec": 45 },
-            { "reps": 14, "targetWeightKg": 18, "restSec": 45 },
-            { "reps": 12, "targetWeightKg": 25, "restSec": 60 }
+            { "reps": 12, "targetWeightKg": 25, "restSec": 60 },
+            { "reps": 11, "targetWeightKg": 27.5, "restSec": 60 },
+            { "reps": 10, "targetWeightKg": 27.5, "restSec": 60 }
           ]
         }
       ]

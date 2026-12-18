@@ -3,33 +3,35 @@
     {
       "id": "ruecken-gesaess-maschinen-40",
       "title": "Rücken, Gesäß und Beine",
-      "description": "Hyperextensions, einbeinige Kettlebell-RDLs, Beinbeuger, Chest-Supported Rows und Schultern. Einsteigergewichte an Maschinen und mit freien Gewichten.",
-      "estimatedDurationMin": 30,
+      "description": "Butterfly Reverse, einbeinige Kettlebell-RDLs, Banded Dead Bugs, Pallof Press, Chest-Supported Rows, Y-Raises und Beinbeuger. Maschinen, freie Gewichte und Widerstandsband.",
+      "estimatedDurationMin": 32,
       "level": "beginner",
       "equipment": [
         "machine",
-        "plates",
         "kettlebell",
+        "resistance-band",
+        "mat",
         "dumbbells",
         "bench"
       ],
       "targetMuscles": [
+        "rear-delts",
         "glutes",
-        "lower-back",
         "hamstrings",
+        "abs",
         "upper-back",
         "lats",
-        "rear-delts",
         "shoulders",
         "traps"
       ],
       "tags": [
         "gerätetraining",
         "rückseite",
+        "core",
         "einsteiger"
       ],
-      "exerciseCount": 6,
-      "setCount": 18
+      "exerciseCount": 7,
+      "setCount": 21
     }
   ]
 }
