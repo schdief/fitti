@@ -54,7 +54,7 @@ test('catalogue, logbook, settings and detail fit; navigation stays at the botto
       expect(Math.abs(bottom - (page.viewportSize()?.height ?? 0))).toBeLessThan(2)
     }
   }
-  await expect(page.locator('[data-human-body]')).toHaveCount(7)
+  await expect(page.locator('[data-human-body]')).toHaveCount(9)
   // The SVG renderer needs unique gradient/marker IDs even for duplicate exercises.
   expect(await page.locator('svg [id]').evaluateAll((elements) => {
     const ids = elements.map((e) => e.id)
@@ -65,7 +65,7 @@ test('catalogue, logbook, settings and detail fit; navigation stays at the botto
 })
 
 test('workout fits with music, preserves input in rest and completes without errors', async ({ page }) => {
-  // Runs all 21 sets while the figure animates; WebKit on Windows needs longer than 30 s for that.
+  // Running the full workout with animations can take longer than 30 s on Windows WebKit.
   test.setTimeout(60_000)
   const errors: string[] = []
   page.on('pageerror', (error) => errors.push(error.message))
@@ -154,9 +154,9 @@ test('workout fits with music, preserves input in rest and completes without err
   }
   await page.getByRole('button', { name: 'Weiter', exact: true }).click()
   await expect(page.getByRole('status').last()).toHaveText(weight!)
-  for (let i = 0; i < 20; i++) {
+  for (let set = 2; set <= 27; set++) {
     await page.getByRole('button', { name: 'Fertig', exact: true }).click()
-    if (i < 19) await page.getByRole('button', { name: 'Weiter', exact: true }).click()
+    if (set < 27) await page.getByRole('button', { name: 'Weiter', exact: true }).click()
   }
   await expect(page.getByRole('heading', { name: 'Geschafft', exact: true })).toBeVisible()
   await fitsWidth(page)

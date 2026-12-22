@@ -1,0 +1,35 @@
+{
+  "id": "chest-supported-w-raise",
+  "view": "back",
+  "props": [
+    { "type": "bench", "x": 42, "y": 53, "w": 16, "h": 4 },
+    { "type": "mat", "x": 43, "y": 29, "w": 14, "h": 25 },
+    { "type": "dumbbell", "attachTo": "handR" },
+    { "type": "dumbbell", "attachTo": "handL" }
+  ],
+  "poses": {
+    "start": {
+      "head": [50, 20],
+      "neck": [50, 28],
+      "shoulderR": [60, 32],
+      "shoulderL": [40, 32],
+      "elbowR": [63, 43],
+      "elbowL": [37, 43],
+      "handR": [62, 54],
+      "handL": [38, 54],
+      "hip": [50, 54],
+      "kneeR": [59, 71],
+      "kneeL": [41, 71],
+      "footR": [64, 88],
+      "footL": [36, 88]
+    },
+    "mid": {
+      "elbowR": [70, 40],
+      "elbowL": [30, 40],
+      "handR": [79, 29],
+      "handL": [21, 29]
+    }
+  },
+  "arrowJoint": "handR",
+  "emphasis": ["rear-delts", "upper-back"]
+}

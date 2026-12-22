@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "ruecken-gesaess-maschinen-40",
   "title": "Rücken, Gesäß und Beine",
-  "description": "Butterfly Reverse, einbeinige Kettlebell-RDLs, Banded Dead Bugs, Pallof Press, Chest-Supported Rows, Y-Raises und Beinbeuger. Maschinen, freie Gewichte und Widerstandsband.",
-  "estimatedDurationMin": 32,
+  "description": "Butterfly Reverse, einbeinige RDLs und vorgebeugte Reverse Lunges mit Kettlebell, Dead Bugs und Pallof Press mit Band, brustgestützte Rows, Y- und W-Raises und zum Abschluss liegender Beinbeuger.",
+  "estimatedDurationMin": 43,
   "level": "beginner",
   "equipment": ["machine", "kettlebell", "resistance-band", "mat", "dumbbells", "bench"],
   "targetMuscles": [
@@ -58,6 +58,26 @@
             "Wiederholungen je Seite, Standknie leicht gebeugt",
             "Hüfte nach hinten schieben und Rücken neutral halten",
             "Kettlebell nah am Standbein führen"
+          ],
+          "sets": [
+            { "reps": 12, "targetWeightKg": null, "restSec": 75, "note": "je Seite" },
+            { "reps": 11, "targetWeightKg": null, "restSec": 75, "note": "je Seite" },
+            { "reps": 10, "targetWeightKg": null, "restSec": 90, "note": "je Seite" }
+          ]
+        },
+        {
+          "exerciseId": "kettlebell-reverse-lunge-forward-lean",
+          "name": "Reverse Lunges (vorgebeugt) mit Kettlebell",
+          "mode": "reps",
+          "usesWeight": true,
+          "primaryMuscles": ["glutes"],
+          "secondaryMuscles": ["quads", "hamstrings", "abs"],
+          "equipment": ["kettlebell"],
+          "timing": { "toMidSec": 2, "toStartSec": 2 },
+          "cues": [
+            "Kettlebell mit beiden Händen dicht vor der Brust halten",
+            "Je Seite zurücksteigen und den Oberkörper aus der Hüfte leicht vorbeugen",
+            "Rücken neutral halten und über den ganzen vorderen Fuß hochdrücken"
           ],
           "sets": [
             { "reps": 12, "targetWeightKg": null, "restSec": 75, "note": "je Seite" },
@@ -144,6 +164,27 @@
             { "reps": 15, "targetWeightKg": 2, "restSec": 45 },
             { "reps": 14, "targetWeightKg": 2, "restSec": 45 },
             { "reps": 12, "targetWeightKg": 3, "restSec": 60 }
+          ]
+        },
+        {
+          "exerciseId": "chest-supported-w-raise",
+          "name": "Brustgestützte W-Raises",
+          "mode": "reps",
+          "usesWeight": true,
+          "primaryMuscles": ["rear-delts", "upper-back"],
+          "secondaryMuscles": ["shoulders", "traps"],
+          "equipment": ["dumbbells", "bench"],
+          "timing": { "toMidSec": 2, "holdMidSec": 1, "toStartSec": 2 },
+          "weightStepKg": 1,
+          "cues": [
+            "Brust auf der Schrägbank lassen, Nacken lang halten",
+            "Ellbogen gebeugt anheben und die Unterarme nach außen ins W drehen",
+            "Oben kurz halten und die leichten Hanteln kontrolliert absenken"
+          ],
+          "sets": [
+            { "reps": 15, "targetWeightKg": null, "restSec": 45 },
+            { "reps": 14, "targetWeightKg": null, "restSec": 45 },
+            { "reps": 12, "targetWeightKg": null, "restSec": 60 }
           ]
         },
         {

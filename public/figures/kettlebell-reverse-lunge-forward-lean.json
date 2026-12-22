@@ -1,0 +1,40 @@
+{
+  "id": "kettlebell-reverse-lunge-forward-lean",
+  "view": "side",
+  "facing": "right",
+  "props": [{ "type": "kettlebell", "attachTo": "handR" }],
+  "poses": {
+    "start": {
+      "head": [61, 10],
+      "neck": [61, 19],
+      "shoulderR": [62, 23],
+      "shoulderL": [60, 23],
+      "elbowR": [66, 36],
+      "elbowL": [64, 36],
+      "handR": [71, 25],
+      "handL": [69, 25],
+      "hip": [61, 51],
+      "kneeR": [62, 70],
+      "kneeL": [59, 70],
+      "footR": [62, 89],
+      "footL": [58, 88]
+    },
+    "mid": {
+      "head": [66, 34],
+      "neck": [61.5, 41.3],
+      "shoulderR": [60.4, 45.3],
+      "shoulderL": [58.6, 44.3],
+      "elbowR": [57.4, 58.6],
+      "elbowL": [55.6, 57.6],
+      "handR": [67.2, 51.5],
+      "handL": [65.4, 50.5],
+      "hip": [45, 69],
+      "kneeR": [64, 70],
+      "kneeL": [34, 84.5],
+      "footL": [15, 83.5]
+    }
+  },
+  "depthJoints": ["footL"],
+  "arrowJoint": "footL",
+  "emphasis": ["glutes", "quads"]
+}
