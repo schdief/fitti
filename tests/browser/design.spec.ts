@@ -54,7 +54,7 @@ test('catalogue, logbook, settings and detail fit; navigation stays at the botto
       expect(Math.abs(bottom - (page.viewportSize()?.height ?? 0))).toBeLessThan(2)
     }
   }
-  await expect(page.locator('[data-human-body]')).toHaveCount(9)
+  await expect(page.locator('[data-human-body]')).toHaveCount(7)
   // The SVG renderer needs unique gradient/marker IDs even for duplicate exercises.
   expect(await page.locator('svg [id]').evaluateAll((elements) => {
     const ids = elements.map((e) => e.id)
@@ -154,9 +154,9 @@ test('workout fits with music, preserves input in rest and completes without err
   }
   await page.getByRole('button', { name: 'Weiter', exact: true }).click()
   await expect(page.getByRole('status').last()).toHaveText(weight!)
-  for (let set = 2; set <= 27; set++) {
+  for (let set = 2; set <= 21; set++) {
     await page.getByRole('button', { name: 'Fertig', exact: true }).click()
-    if (set < 27) await page.getByRole('button', { name: 'Weiter', exact: true }).click()
+    if (set < 21) await page.getByRole('button', { name: 'Weiter', exact: true }).click()
   }
   await expect(page.getByRole('heading', { name: 'Geschafft', exact: true })).toBeVisible()
   await fitsWidth(page)

@@ -3,8 +3,8 @@
     {
       "id": "ruecken-gesaess-maschinen-40",
       "title": "Rücken, Gesäß und Beine",
-      "description": "Butterfly Reverse, einbeinige RDLs und vorgebeugte Reverse Lunges mit Kettlebell, Dead Bugs und Pallof Press mit Band, brustgestützte Rows, Y- und W-Raises und zum Abschluss liegender Beinbeuger.",
-      "estimatedDurationMin": 43,
+      "description": "Butterfly Reverse, einbeinige Kettlebell-RDLs, Banded Dead Bugs, Pallof Press, Chest-Supported Rows, Y-Raises und Beinbeuger. Maschinen, freie Gewichte und Widerstandsband.",
+      "estimatedDurationMin": 32,
       "level": "beginner",
       "equipment": [
         "machine",
@@ -30,8 +30,8 @@
         "core",
         "einsteiger"
       ],
-      "exerciseCount": 9,
-      "setCount": 27
+      "exerciseCount": 7,
+      "setCount": 21
     }
   ]
 }
